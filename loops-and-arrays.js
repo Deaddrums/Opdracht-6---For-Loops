@@ -12,7 +12,10 @@
 // ==========================================
 
 const meetingTimes = ['09:00', '10:30', '14:00', '15:30', '17:00'];
-
+for (let i =9; i > 18; i++){
+    if (i === 9){console.log('Vergadering om 0'+i':00')}
+    else if(i === 9){console.log('Vergadering om 0'+i':00')}
+}
 
 // ==========================================
 // Opdracht 2. In tegenstelling tot Bob, werken de andere medewerkers van Loop-it Solutions wél hard.
